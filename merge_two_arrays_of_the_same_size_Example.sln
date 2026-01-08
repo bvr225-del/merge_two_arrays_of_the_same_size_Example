@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "merge_two_arrays_of_the_same_size_Example", "merge_two_arrays_of_the_same_size_Example\merge_two_arrays_of_the_same_size_Example.csproj", "{F24C3783-4412-431B-8114-7AF442C8E062}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F24C3783-4412-431B-8114-7AF442C8E062}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F24C3783-4412-431B-8114-7AF442C8E062}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F24C3783-4412-431B-8114-7AF442C8E062}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F24C3783-4412-431B-8114-7AF442C8E062}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BD3DF451-B8CB-4B02-AC34-3E9D760725B6}
+	EndGlobalSection
+EndGlobal
